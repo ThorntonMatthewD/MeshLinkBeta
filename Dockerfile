@@ -15,4 +15,4 @@ COPY . /app
 RUN source ~/.bashrc && \
   poetry install --no-interaction --no-ansi
 
-CMD ["python", "main.py"]
+CMD ["/bin/bash", "-c", "source ~/.bashrc && poetry run python main.py"]

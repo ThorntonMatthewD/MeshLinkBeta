@@ -4,7 +4,7 @@
  - Send messages to and from discord
  - Send packet information to discord
  - Plugin system (see example plugin in `plugins/testcommand.py`)
- 
+
  ### Mesh only
  - Weather forecast
  - Ping
@@ -19,7 +19,7 @@
 ### Discord
 send (message)
 
-## Setup 
+## Setup
 
  1. Download the python script and config-example.yml from Github
  2. Rename config-example.yml to config.yml before editing (step 10)
@@ -33,7 +33,12 @@ send (message)
  10. Add your discord bot token and channel id(s) to config.yml (optional)
  11. If you are using serial set `use_serial` to `True` otherwise get your nodes ip and put it into the `radio_ip` setting
  12. configure config.yml to your liking
- 14. `python main.py`
+ 13. `python main.py`
+
+## Alternative Docker Setup
+1. Follow steps 1-13 above.
+2. `docker build -t meshlinkbeta:latest .`
+3. `docker run -it meshlinkbeta:latest`
 
 ## Updating
 You may receive a log in the console like this:
